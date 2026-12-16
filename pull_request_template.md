@@ -15,7 +15,7 @@ Used by: Farmalogg-AS/<repo>#<number>
 
 **Blast Radius:** <!-- What could break, e.g. the Apotek export. -->
 
-**Deploy:** <!-- Order relative to the other PRs, and any `terraform apply`. -->
+**Deploy:** <!-- Manual steps such as `terraform apply`, with the exact commands. Name a merge order only if merging in another order breaks the build or causes conflicts, e.g. a dependency that isn't released yet. Deploy order between services doesn't matter. -->
 
 <!--
 - Write in the domain language from GLOSSARY.md (Farmalogg-AS/root), and keep it brief: only what a reviewer needs
