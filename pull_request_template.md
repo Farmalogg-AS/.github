@@ -2,6 +2,7 @@
 
 Depends on: Farmalogg-AS/<repo>#<number>
 Used by: Farmalogg-AS/<repo>#<number>
+Same change as: Farmalogg-AS/<repo>#<number>
 
 <!-- What changes for users or consumers, in a sentence or two. -->
 
@@ -21,6 +22,9 @@ Used by: Farmalogg-AS/<repo>#<number>
 - Write in the domain language from GLOSSARY.md (Farmalogg-AS/root), and keep it brief: only what a reviewer needs
   that neither the ticket nor the commits say.
 - Depends on and Used by link the PRs in other repos for the same ticket. Open the PR the others depend on first.
-- Leave out Depends on, Used by and any label that has nothing to say. A label can have bullets under it.
+- Same change as links the PR in another repo that makes the same change without depending on this one, such as a
+  dependency bump.
+- Leave out Depends on, Used by, Same change as and any label that has nothing to say. A label can have bullets under
+  it.
 - That it builds and the tests pass is a given, so leave it out.
 -->
